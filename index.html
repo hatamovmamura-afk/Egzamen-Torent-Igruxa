@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>GameQuest | Discover Your Next Adventure</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1337ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101322",
+                        "accent-purple": "#a855f7"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .neon-glow:hover {
+            box-shadow: 0 0 20px rgba(19, 55, 236, 0.4);
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 w-full glass-effect border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-8">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 shrink-0">
+                <div class="bg-primary p-2 rounded-lg flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-2xl">sports_esports</span>
+                </div>
+                <h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">GameQuest
+                </h1>
+            </div>
+            <!-- Search Bar -->
+            <div class="flex-1 max-w-xl">
+                <div class="relative group">
+                    <span
+                        class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+                    <input id="input1"
+                        class="w-full bg-slate-100 dark:bg-slate-900/50 border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 rounded-full py-3 pl-12 pr-6 text-sm font-medium transition-all placeholder:text-slate-500"
+                        placeholder="Search games, creators, or news..." type="text" />
+                </div>
+            </div>
+            <button id="btnk"
+                class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-7 py-2 rounded-xl">Qidirish</button>
+
+
+
+            <!-- Nav Actions -->
+            <nav class="hidden lg:flex items-center gap-8 mr-4">
+                <a class="text-sm font-bold text-primary" href="#">Browse</a>
+                <a class="text-sm font-bold text-slate-500 hover:text-primary transition-colors" href="#">News</a>
+                <a class="text-sm font-bold text-slate-500 hover:text-primary transition-colors" href="#">Store</a>
+            </nav>
+            <div class="flex items-center gap-4 shrink-0">
+                <!-- <button class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-7 py-2 rounded-xl ">
+                    <a href="admin/admin.html">Admin</a>
+                </button> -->
+
+                <button class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-7 py-2 rounded-xl ">
+                    <a href="./signin.html">Sign In</a>
+                </button>
+
+                <button class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-7 py-2 rounded-xl ">
+                    <a href="./signup.html">Sign Ap</a>
+                </button>
+            </div>
+        </div>
+
+    </header>
+    <main class="max-w-7xl mx-auto px-6 py-8">
+        <!-- Sub-Nav Categories -->
+        <!-- Featured Hero Section -->
+        <section class="mb-12 rounded-xl overflow-hidden relative h-[450px] group">
+            <div class="absolute inset-0 bg-cover bg-center"
+                data-alt="Cyberpunk futuristic city landscape at night with neon lights"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBR8yPoOGO0FgpZ83CpPAL1pu7VorL1vovvWUKNRyE-G5sT3O1apCOpngeWP2jKwSFQBl32XdjAx5JPMhpoQtqOSM5fSMSe7p5am4PPj5FYOok-ttvXCJspvW3a2goZmUkELefyk-cW3r1y4lgNPjKRpR0d-2GrtrdjHwp3mrXc8r_9FKwaQ8wWnR7fy4UI6EHjdKfXKM22szUMgmzXS8okbkUxulLByd9gjMrOT1IoSdWEFmEY1UvoxGG8e4aoSDioFCzcvfCcFUDF')">
+            </div>
+
+            <div class="absolute inset-0 bg-gradient-to-r from-background-dark via-background-dark/40 to-transparent">
+                <div class="swiper">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+                        <div class="swiper-slide">
+                            <img src="https://gamezone.cfl.ca/share.png" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://gamingalaxy.in/wp-content/uploads/2023/02/Blue-And-Purple-Cyberpunk-Game-Zone-Facebook-Cover.png"
+                                alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://gaming-zone.eu/wp-content/uploads/2024/03/20240301_224645.jpg" alt="">
+                        </div>
+                        
+                    </div>
+                    <!-- If we need pagination -->
+                    <div class="swiper-pagination"></div>
+
+                    <!-- If we need navigation buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+
+                    <!-- If we need scrollbar -->
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </div>
+
+
+            <div class="relative h-full flex flex-col justify-center px-12 max-w-2xl">
+                <span
+                    class="inline-block px-3 py-1 bg-accent-purple text-white text-[10px] font-extrabold uppercase tracking-widest rounded mb-4">New
+                    DLC Released</span>
+                <h2 class="text-5xl font-extrabold text-white mb-4 leading-tight">Cyberpunk 2077: Phantom Liberty</h2>
+                <p class="text-slate-300 text-lg mb-8 leading-relaxed">Dive into the dark heart of Dogtown. Experience
+                    the high-stakes spy-thriller expansion in the neon-drenched Night City.</p>
+                <div class="flex items-center gap-4">
+                    <button
+                        class="px-8 py-4 bg-primary text-white rounded-full font-bold text-base hover:scale-105 transition-transform flex items-center gap-2">
+                        <span class="material-symbols-outlined">play_circle</span> Explore Now
+                    </button>
+                    <button
+                        class="px-8 py-4 glass-effect text-white rounded-full font-bold text-base hover:bg-white/10 transition-all">
+                        Wishlist
+                    </button>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- Top Discovery Grid -->
+        <div class="flex items-center justify-between mb-8">
+            <h3 class="text-2xl font-extrabold flex items-center gap-2">
+                <span class="w-1.5 h-8 bg-primary rounded-full"></span>
+                Top Discovery
+            </h3>
+            <a class="text-primary font-bold text-sm flex items-center gap-1 hover:underline" href="#">
+                View all <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+        </div>
+
+        <!-- <div class="info"></div> -->
+        <div id="games" class="grid grid-cols-3 gap-6 p-5">
+            <!-- JavaScript orqali kartalar qo‘yiladi -->
+        </div>
+
+
+
+
+
+
+        <div id="row4" class="flex  justify-between">
+
+        </div>
+
+        </div>
+    </main>
+    <!-- Newsletter Footer -->
+    <footer
+        class="mt-20 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-background-dark/80 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-primary p-2 rounded-lg flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white text-xl">sports_esports</span>
+                        </div>
+                        <h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">
+                            GameQuest</h2>
+                    </div>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed mb-6">Your ultimate destination for
+                        everything gaming. Stay updated, connected, and ahead of the game.</p>
+                    <div class="flex items-center gap-4">
+                        <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined">chat</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined">live_tv</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined">public</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold text-slate-900 dark:text-white mb-6">Company</h5>
+                    <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Career</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-slate-900 dark:text-white mb-6">Support</h5>
+                    <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Community Rules</a></li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-1">
+                    <h5 class="font-bold text-slate-900 dark:text-white mb-6">Join the Quest</h5>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Get weekly updates on the hottest game
+                        releases and hidden gems.</p>
+                    <div class="flex flex-col gap-3">
+                        <input
+                            class="w-full bg-slate-100 dark:bg-slate-900 border-slate-200 dark:border-slate-800 focus:border-primary focus:ring-primary rounded-full px-6 py-3 text-sm"
+                            placeholder="Email address" type="email" />
+                        <button
+                            class="w-full bg-primary text-white font-bold py-3 rounded-full hover:bg-primary/90 transition-all">Subscribe
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500 dark:text-slate-500">
+                <p>© 2024 GameQuest. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a class="hover:text-slate-300" href="#">English (US)</a>
+                    <a class="hover:text-slate-300" href="#">Currency: USD</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="swiper.js"></script>
+    <script src="js.js"></script>
+</body>
+</html>

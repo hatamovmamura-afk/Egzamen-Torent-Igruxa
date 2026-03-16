@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Game Details - Elden Ring: Shadow of the Erdtree</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1337ec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a0a0a",
+                        "surface-dark": "#161b33",
+                        "accent-dark": "#232948",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif
+        }
+
+        .glass-panel {
+            background: rgba(22, 27, 51, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1)
+        }
+
+        .bg-blur-hero {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            background-image: linear-gradient(to bottom, rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 1)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuBVirRz3G7yBAKkYX5wGh1xtis6vwY0aLH4DffRtjeovI1jLdp_eP-0UHr3esqm1zpD-sBhRi2PB26YdYnkjXjmV2fIYGsIxgc96F1NnAUbOPFbden4fMIXmBz44MDk1yfkT5NUqn4Zi3zT8BUV9ST-6WQ_nZt0Xh2HHg3CxtpcRF9kGEwwq58Z2BYCJjEna8F9T0BgsMuwQwEe49hqJfor0NV-hH7-IPjgQs9QzGAF3xw3GDHYG2mLXGfll9rrslUnWRnn-r36ZBfH);
+            background-size: cover;
+            background-position: center;
+            filter: blur(60px) brightness(0.4);
+            transform: scale(1.1)
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+    <div class="bg-blur-hero" data-alt="Blurred colorful gaming background art for atmosphere"></div>
+    <div class="relative flex flex-col w-full min-h-screen overflow-x-hidden">
+        <!-- Top Navigation Bar -->
+        <header class="sticky top-0 z-50 w-full glass-effect border-b border-slate-200 dark:border-slate-800">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-8">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 shrink-0">
+                    <div class="bg-primary p-2 rounded-lg flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white text-2xl">sports_esports</span>
+                    </div>
+                    <h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">GameQuest
+                    </h1>
+                </div>
+                <!-- Search Bar -->
+                <div class="flex-1 max-w-xl">
+                    <div class="relative group">
+                        <span
+                            class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+                        <input
+                            class="w-full bg-slate-100 dark:bg-slate-900/50 border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 rounded-full py-3 pl-12 pr-6 text-sm font-medium transition-all placeholder:text-slate-500"
+                            placeholder="Search games, creators, or news..." type="text" />
+                    </div>
+                </div>
+                <!-- Nav Actions -->
+                <nav class="hidden lg:flex items-center gap-8 mr-4">
+                    <a class="text-sm font-bold text-primary" href="#">Browse</a>
+                    <a class="text-sm font-bold text-slate-500 hover:text-primary transition-colors" href="#">News</a>
+                    <a class="text-sm font-bold text-slate-500 hover:text-primary transition-colors" href="#">Store</a>
+                </nav>
+                <div class="flex items-center gap-4 shrink-0">
+                    <button
+                        class="relative p-2.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-primary/10 hover:text-primary transition-all">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span
+                            class="absolute top-2 right-2.5 w-2 h-2 bg-red-500 rounded-full ring-2 ring-background-dark"></span>
+                    </button>
+                    <div class="w-10 h-10 rounded-full ring-2 ring-primary/20 p-0.5">
+                        <img alt="User Profile" class="w-full h-full rounded-full object-cover"
+                            data-alt="Close-up portrait of a male gamer profile picture"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUC_oI0HIHhsgxMvzYV_7yBHfen105C6p2TtHdWJWp-dMvesw8_MI5e-1cJs2SkPVBLO3YeU7v4W26JltoRo-xh2UU_UKP3Pv0ypcU9_DyQ-gC4Eb8ZRZEvmOBOkZCQWbCADET9NtN_AhrsDPsQ_GSRTconeUpdLDPqYiepnm9guALHvtBHsDFTO61dvpDVgP8CnYSs8DhcxBGomU1o9G79BZQ0m8cXS8NuZW_YYcAMOeLvnKRDHeXUTX8BWczS700Luy5eYnQddkc" />
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="max-w-7xl mx-auto w-full px-6 lg:px-10 py-12 flex flex-col lg:flex-row gap-12">
+            <!-- Left Content Area -->
+            <div class="flex-1 space-y-10">
+                <!-- Hero Section -->
+                <section class="space-y-6">
+                    <div
+                        class="inline-flex items-center gap-2 bg-primary/20 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                        <span class="material-symbols-outlined text-sm">trending_up</span>
+                        Trending Now
+                    </div>
+                    <h2  class="text-5xl lg:text-7xl font-extrabold leading-tight">Game Zone <br /><span
+                            class="text-primary">The best game</span></h2>
+                    <div class="flex flex-wrap items-center gap-6 text-sm">
+                        <div class="flex items-center gap-1 text-yellow-400">
+                            <span class="material-symbols-outlined fill-1">star</span>
+                            <span class="material-symbols-outlined fill-1">star</span>
+                            <span class="material-symbols-outlined fill-1">star</span>
+                            <span class="material-symbols-outlined fill-1">star</span>
+                            <span class="material-symbols-outlined">star_half</span>
+                            <span class="ml-2 text-white font-bold">4.9</span>
+                            <span class="text-slate-400 font-normal">(12.4k Reviews)</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <span class="material-symbols-outlined text-primary">groups</span>
+                            <span>98,402 Playing now</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <span class="material-symbols-outlined text-primary">verified</span>
+                            <span>Official Release</span>
+                        </div>
+                    </div>
+                </section>
+                <!-- Media Gallery -->
+                <section class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-2xl font-bold">Gallery</h3>
+                        
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-64 lg:h-80">
+                        <!-- <div class="md:col-span-2 relative group overflow-hidden rounded-xl cursor-pointer">
+                            <img alt="Gameplay screenshot 1"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Dynamic gameplay scene showing epic boss battle"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOGzoMA_if8KTr9T1xPLlZwQg78jyF6IjKQTbn1hwY13IVoAqvlMfs-yOBIR0TkqqPJKijQxdwE6nJEav7thW2PqIXCfdP3_FZHdGOSCNt3XZjrd49-yRY_IP9nCq89ignJO9xkFUJgwTKHO4is66Rk4ZvZwU0xQvrorp09QkZEcGQv3OK9CM-ycEz81IZwZPYbJOz6SOe5w4WhCydrYV5HVSLHK2YymiwEQgitDAQQo6-d6VEo89H6pzdExf7YnD-W5u03nbVLkJG" />
+                            <div
+                                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                <span class="material-symbols-outlined text-5xl">play_circle</span>
+                            </div>
+                        </div> -->
+                        <div id="fit">
+
+                        </div>
+                        <!-- <div class="flex flex-col gap-4"> -->
+                            <!-- <div class="h-1/2 rounded-xl overflow-hidden cursor-pointer group">
+                                <img alt="Gameplay screenshot 2"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                    data-alt="Stunning environmental landscape from the game"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpR2dEpFLzS75CanWULWb8qzTGUH8RZykB5lXfNF44qU59Vaca-PM-UTYKXqdRaBj7LEa0FCcIXEht29YTTlav5k4Z1VRw1cgNN8f26j_hZC4-3WaXeL3bGTgg2vIUzc_rphwQPeISb0X8SpS4q3iQAZ4QDCAhspeasxw7YK_G2QdwdCpVrfPGXtnMW2LjcPygzKBvXxB2ZJmBruzx1DiuzFGJce7dntwPXH2AfGbSsRCsIYarAD_IILmO4iyFN90rYeNXxfdz2WEH" />
+                            </div> -->
+                            <!-- <div id="fit" class="h-1/2 rounded-xl overflow-hidden cursor-pointer group relative">
+
+                                <div id="fit2"
+                                    class="absolute inset-0 bg-black/60 flex items-center justify-center text-sm font-bold">
+                                </div>
+                            </div> -->
+                        <!-- </div> -->
+                    </div>
+                </section>
+                <!-- About & Info Tabs -->
+                <!-- <section class="space-y-6">
+                    <div class="flex border-b border-white/10 gap-8 overflow-x-auto pb-1">
+                        <button class="text-primary font-bold border-b-2 border-primary pb-3 whitespace-nowrap">About
+                            Game</button>
+                        <button
+                            class="text-slate-400 font-bold hover:text-white transition-colors pb-3 whitespace-nowrap">Requirements</button>
+                        <button
+                            class="text-slate-400 font-bold hover:text-white transition-colors pb-3 whitespace-nowrap">Reviews</button>
+                        <button
+                            class="text-slate-400 font-bold hover:text-white transition-colors pb-3 whitespace-nowrap">DLC
+                            &amp; Updates</button>
+                    </div>
+                    <div class="prose prose-invert max-w-none text-slate-300 leading-relaxed space-y-4">
+                        <p class="text-lg">Guided by Empyrean Miquella, players are summoned to the Land of Shadow, a
+                            place obscured by the Erdtree where the goddess Marika first set foot. In these strange new
+                            lands, players discover the dark secrets of the world, meeting others who follow in
+                            Miquella’s footsteps with ulterior motives.</p>
+                        <p>Experience a new adventure in the Land of Shadow, full of new mysteries, perilous dungeons,
+                            and new enemies, weapons and equipment. Discover uncharted territories, face formidable
+                            adversaries, and bask in the satisfying triumph of victory.</p>
+
+                    </div>
+                </section> -->
+
+                <!-- <section  class="glass-panel rounded-2xl p-8 space-y-6">
+                    <h3 class="text-2xl font-bold">System Requirements</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <div class="space-y-4">
+                            <h4 class="text-primary font-bold uppercase text-xs tracking-widest">Minimum</h4>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">OS</span> <span>Windows 10</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Processor</span> <span>INTEL CORE I5-8400</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Memory</span> <span>12 GB RAM</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Graphics</span> <span>NVIDIA GTX 1060 6GB</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Storage</span> <span>60 GB available space</span></li>
+                            </ul>
+                        </div>
+                        <div class="space-y-4">
+                            <h4 class="text-primary font-bold uppercase text-xs tracking-widest">Recommended</h4>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">OS</span> <span>Windows 11</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Processor</span> <span>INTEL CORE I7-10700K</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Memory</span> <span>16 GB RAM</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Graphics</span> <span>NVIDIA RTX 3070 8GB</span></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                        class="text-slate-400">Storage</span> <span>80 GB SSD Recommended</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section> -->
+            </div>
+        </main>
+        <footer
+            class="mt-20 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-background-dark/80 pt-16 pb-12">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <div class="lg:col-span-1">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="bg-primary p-2 rounded-lg flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-xl">sports_esports</span>
+                            </div>
+                            <h2 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white uppercase">
+                                GameQuest</h2>
+                        </div>
+                        <p class="text-slate-500 dark:text-slate-400 leading-relaxed mb-6">Your ultimate destination for
+                            everything gaming. Stay updated, connected, and ahead of the game.</p>
+                        <div class="flex items-center gap-4">
+                            <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                                href="#">
+                                <span class="material-symbols-outlined">chat</span>
+                            </a>
+                            <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                                href="#">
+                                <span class="material-symbols-outlined">live_tv</span>
+                            </a>
+                            <a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all"
+                                href="#">
+                                <span class="material-symbols-outlined">public</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-slate-900 dark:text-white mb-6">Company</h5>
+                        <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Career</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Partners</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-slate-900 dark:text-white mb-6">Support</h5>
+                        <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Community Rules</a></li>
+                        </ul>
+                    </div>
+                    <div class="lg:col-span-1">
+                        <h5 class="font-bold text-slate-900 dark:text-white mb-6">Join the Quest</h5>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Get weekly updates on the hottest
+                            game
+                            releases and hidden gems.</p>
+                        <div class="flex flex-col gap-3">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-slate-900 border-slate-200 dark:border-slate-800 focus:border-primary focus:ring-primary rounded-full px-6 py-3 text-sm"
+                                placeholder="Email address" type="email" />
+                            <button
+                                class="w-full bg-primary text-white font-bold py-3 rounded-full hover:bg-primary/90 transition-all">Subscribe
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500 dark:text-slate-500">
+                    <p>© 2024 GameQuest. All rights reserved.</p>
+                    <div class="flex items-center gap-6">
+                        <a class="hover:text-slate-300" href="#">English (US)</a>
+                        <a class="hover:text-slate-300" href="#">Currency: USD</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="info.js"></script>
+</body>
+
+</html>

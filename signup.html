@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sign In - DesignApp</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <div class="flex min-h-screen w-full flex-col lg:flex-row">
+        <!-- Left Side: Decorative Abstract Background -->
+        <div class="relative hidden lg:flex lg:w-1/2 flex-col justify-between p-12 overflow-hidden bg-background-dark">
+            <div class="absolute inset-0 opacity-40">
+                <div class="h-full w-full bg-cover bg-center" data-alt="Abstract flowing green and dark neon patterns"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDODlTC1dfj-23mZ-wcOe09jgKYRfjnSBCUaB4r0xvNjobHr6UedCfEwgb4iyTlZQP3sZ9XBLqFQeva0XiR5PvbVhIMWECzBSW5coekd5bt3vzxgYrP3ScpeJzP6a-alk2nov-QWak68K2yq9arb3yI6ibV7heCUgBVHtku0JIs-kDN7PZGjV_DyR8y4xuAob-WJtJG7CzjfI-drYQeXpjzjqLr-IY-He2PG74aacOoy17ZvT0R9mT8M9UhN6eu_9eOeN2zZRDz1h8');">
+                </div>
+            </div>
+            <div class="relative z-10 flex items-center gap-2">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-background-dark">
+                    <span class="material-symbols-outlined font-bold">polymer</span>
+                </div>
+                <span class="text-2xl font-black tracking-tight text-white">DesignApp</span>
+            </div>
+            <div class="relative z-10 max-w-md">
+                <h1 class="text-5xl font-black leading-tight text-white mb-6">Create something extraordinary today.</h1>
+                <p class="text-lg text-slate-300">Join over 20,000 designers and developers building the future of the
+                    web with our intuitive design tools.</p>
+            </div>
+            <div class="relative z-10 flex gap-4">
+                <div class="flex -space-x-3 overflow-hidden">
+                    <img alt="" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark"
+                        data-alt="Profile picture of a community member"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-ucKC2N8Ke-1VTvX6qjEV1ZLRoVquIm1W5vLSfuqH-RMzc4HmTyIw0tc1oF-Y-WFe_Wd8ya4Gkwv9F1Ht0N385R9gEDTxyQtMbtoMvXP651ZJOh_ABqtOAFScY7ccVqqppVgt84ToqaLE_eMWkdPd8w12FHmCCV-pPgWhYzi1jUq0JSuivDAhaFEq07nW09x5DY80-5aT5aeiWuEZ8HNhA1C1eRjnKq0Ed6r3wgOqh20d2-0LgPo94U1W_sv8pphJ_0SBOSJafiY" />
+                    <img alt="" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark"
+                        data-alt="Profile picture of a community member"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuABonPoSqRAF9Pc8MEZ7nOFqEHfU1ImeUvA_PB3QX7ZGm6Ilw96gArQ6Z2FKo0-72LGi96uBdrcK_m4Y9lmIhgmhkf-i72BJQVLewLTFruYRTIIvFPVoP5FfiHGhrZ8hk4zyOwZZrNvItW-iP3T8C49a_QFy7Pmz2stRf4EgSMKb1iRxZa6uoxclxTwk3JVdL8q2rDB88TK-jfn6TsgyYhSSXttGLp0_z7WH4iDt6jtLx08GrvDnLU8wKQkkbzoRVOY4qU3Qf6um9U" />
+                    <img alt="" class="inline-block h-10 w-10 rounded-full ring-2 ring-background-dark"
+                        data-alt="Profile picture of a community member"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlzBCvhcmz6IwSdfv7XBMAenuqTp-bPZqDb4VsZN37SezhZ3byZ5BsWOONI_YQ1FlsLqb9gV77VXJMJre54iFp7Uz2kjZsUNXDJWkLvKYxjE6ti7YIVlL3vtF4PZC_jhB039fAmVugjaO1qAhM_zYUd0-d6WFhNI3hlLB6GgXhQ4EgVQ6YqSJgMUTOzr9FYuvRkV0g1tR1pTigHHK4-Inuj3Fu9I67wINsa7mlDAMTeQF0y1-7yfIiOz7JK4Tz1ghOmJU8AI0VY5g" />
+                </div>
+                <div class="flex items-center text-sm font-medium text-slate-300">
+                    Trusted by industry experts
+                </div>
+            </div>
+        </div>
+        <!-- Right Side: Sign In Form -->
+        <div class="flex flex-1 flex-col justify-center bg-white dark:bg-background-dark px-6 py-12 lg:px-24">
+            <div class="mx-auto w-full max-w-[440px]">
+                <div class="mb-10 lg:hidden flex items-center gap-2">
+                    <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-background-dark">
+                        <span class="material-symbols-outlined text-sm font-bold">polymer</span>
+                    </div>
+                    <span class="text-xl font-black tracking-tight dark:text-white">DesignApp</span>
+                </div>
+                <div class="flex flex-col gap-2 text-left mb-8">
+                    <h2 class="text-3xl font-black leading-tight tracking-tight text-slate-900 dark:text-slate-100">
+                        Welcome Back
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        Please enter your details to access your account.
+                    </p>
+                </div>
+                <form class="space-y-5" onsubmit="event.preventDefault()">
+                    <div class="flex flex-col gap-2">
+                        <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="email">
+                            Email Address
+                        </label>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">mail</span>
+                            <input
+                                class="w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 py-4 pl-12 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none"
+                                id="email1" placeholder="name@company.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <div class="flex justify-between items-center">
+                            <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="password">
+                                Password
+                            </label>
+                            <a class="text-xs font-bold text-primary hover:underline" href="#">Forgot password?</a>
+                        </div>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">lock</span>
+                            <input
+                                class="w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 py-4 pl-12 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none"
+                                id="password1" placeholder="••••••••" type="password" />
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 py-2">
+                        <input class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary" id="remember"
+                            type="checkbox" />
+                        <label class="text-sm text-slate-600 dark:text-slate-400" for="remember">Remember me for 30
+                            days</label>
+                    </div>
+                    <div class="flex flex-col gap-4 pt-2">
+                        <button id="btn"
+                            class="flex w-full items-center justify-center rounded-xl bg-primary px-5 py-4 text-base font-bold text-background-dark shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all active:scale-[0.98]"
+                            type="button">
+                            Login
+                        </button>
+                    </div>
+                </form>
+                <div class="mt-10">
+                    <div class="relative flex items-center py-5">
+                        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+                        <span class="flex-shrink mx-4 text-sm font-medium text-slate-400">Or continue with</span>
+                        <div class="flex-grow border-t border-slate-200 dark:border-slate-800"></div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button id="btn2"
+                            class="flex items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-800 py-3 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all">
+                            <svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M12.48 10.92v3.28h7.84c-.24 1.84-.909 3.264-2.09 4.413-1.18 1.15-2.6 1.89-4.8 1.89-4.3 0-7.81-3.41-7.81-7.7s3.51-7.7 7.81-7.7c2.31 0 4.26.83 5.66 2.13l2.32-2.32C19.39 2.73 16.44 1.5 12.48 1.5 6.48 1.5 1.5 6.48 1.5 12.5s4.98 11 10.98 11c3.12 0 5.66-1.02 7.74-3.12 2.08-2.1 2.82-5.04 2.82-7.46 0-.71-.06-1.39-.18-2.01H12.48z">
+                                </path>
+                            </svg>
+                            Google
+                        </button>
+                        <button
+                            class="flex items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-slate-800 py-3 px-4 text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all">
+                            <svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12c0 4.419 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z">
+                                </path>
+                            </svg>
+                            GitHub
+                        </button>
+                    </div>
+                </div>
+                <div class="mt-12 text-center">
+                    <p class="text-xs text-slate-500">
+                        By signing in, you agree to our <a class="underline" href="#">Terms of Service</a> and <a
+                            class="underline" href="#">Privacy Policy</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script type="module" src="./singup.js"></script>
+</body>
+
+</html>
